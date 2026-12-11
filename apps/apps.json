@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "updated": "2026-12-12",
+  "categories": [
+    {
+      "id": "navigation",
+      "name": "Navigation"
+    },
+    {
+      "id": "charging",
+      "name": "Charging"
+    },
+    {
+      "id": "video",
+      "name": "Video"
+    },
+    {
+      "id": "music",
+      "name": "Music"
+    },
+    {
+      "id": "social",
+      "name": "Social"
+    },
+    {
+      "id": "games",
+      "name": "Games"
+    },
+    {
+      "id": "essentials",
+      "name": "Essentials"
+    }
+  ],
+  "apps": [
+    {
+      "pkg": "app.morphe.android.apps.maps.automotive",
+      "name": "Google Maps for 7xbox",
+      "developer": "Google · patched for Zeekr",
+      "category": "navigation",
+      "version": "26.10.120003.E · zeekr.4",
+      "size": 105983554,
+      "featured": true,
+      "requires": [
+        "app.revanced.android.gms"
+      ],
+      "url": "https://github.com/kitnipanz/7xdash-companion/releases/download/v1.9.7-beta/maps-zeekr-0.2.0-zeekr.4.apk",
+      "summary": "Google Maps Automotive, patched for this car",
+      "description": "Google Maps for Android Automotive with the zeekr-maps-automotive-patches (0.2.0-zeekr.4). Runs with MicroG RE. Its maps on the HUD and the driver display work with Road view and the driver display map.",
+      "icon": "apps/icons/app.morphe.android.apps.maps.automotive.png",
+      "warning": ""
+    },
+    {
+      "pkg": "app.revanced.android.gms",
+      "name": "MicroG RE",
+      "developer": "MorpheApp",
+      "category": "essentials",
+      "version": "7.6.0",
+      "size": 46216979,
+      "featured": false,
+      "url": "https://github.com/MorpheApp/MicroG-RE/releases/download/7.6.0/microg-7.6.0-icon-arm64-v8a.apk",
+      "summary": "Google sign-in for Morphe-patched apps",
+      "description": "A microG fork that serves apps patched by Morphe or ReVanced (Maps for 7xbox, YouTube, YouTube Music). Install it first. Unpatched Google apps use \"Google services\" instead.",
+      "icon": "apps/icons/app.revanced.android.gms.png",
+      "requires": [],
+      "warning": ""
+    },
+    {
+      "pkg": "com.xatori.Plugshare",
+      "name": "PlugShare",
+      "developer": "PlugShare · AAOS build",
+      "category": "charging",
+      "version": "AAOS v1.8.2",
+      "size": 27785833,
+      "featured": true,
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/PlugShare-Automotive-1.8.2.apk",
+      "summary": "Find EV chargers near you",
+      "description": "PlugShare for Android Automotive: a map of public EV chargers with plug types, check-ins, photos and reviews from other drivers.",
+      "icon": "apps/icons/com.xatori.Plugshare.png",
+      "requires": [],
+      "warning": ""
+    },
+    {
+      "pkg": "lab.sevenx.dash",
+      "name": "7xDash",
+      "developer": "7x Lab",
+      "category": "essentials",
+      "version": "1.9.10-beta",
+      "size": 91140341,
+      "featured": false,
+      "url": "https://github.com/kitnipanz/7xdash-companion/releases/download/v1.9.10-beta/7xDash-1.9.10-beta-5960482.apk",
+      "summary": "Dashboard companion for the 7X",
+      "description": "7xDash companion app.",
+      "icon": "apps/icons/lab.sevenx.dash.png",
+      "requires": [],
+      "warning": ""
+    },
+    {
+      "pkg": "app.morphe.android.youtube",
+      "name": "YouTube",
+      "developer": "Google · Morphe patches 2.5.0",
+      "category": "video",
+      "version": "21.35.448",
+      "size": 223224127,
+      "featured": true,
+      "requires": [
+        "app.revanced.android.gms"
+      ],
+      "url": "https://github.com/kitnipanz/7xdash-companion/releases/download/apps-2026-12/YouTube-21.35.448-patches-2.5.0.apk",
+      "summary": "No ads, background play",
+      "description": "YouTube 21.35.448 with Morphe patches 2.5.0: no ads and background play. Signs in with MicroG RE.",
+      "icon": "apps/icons/app.morphe.android.youtube.png",
+      "warning": ""
+    },
+    {
+      "pkg": "app.morphe.android.apps.youtube.music",
+      "name": "YouTube Music",
+      "developer": "Google · Morphe patches 2.5.0",
+      "category": "music",
+      "version": "9.35.54",
+      "size": 74642604,
+      "featured": false,
+      "requires": [
+        "app.revanced.android.gms"
+      ],
+      "url": "https://github.com/kitnipanz/7xdash-companion/releases/download/apps-2026-12/YouTube-Music-9.35.54-patches-2.5.0.apk",
+      "summary": "Music with background play",
+      "description": "YouTube Music 9.35.54 with Morphe patches 2.5.0. Signs in with MicroG RE.",
+      "icon": "apps/icons/app.morphe.android.apps.youtube.music.png",
+      "warning": ""
+    },
+    {
+      "pkg": "org.smarttube.stable",
+      "name": "SmartTube",
+      "developer": "yuliskov",
+      "category": "video",
+      "version": "32.80",
+      "size": 26782777,
+      "featured": false,
+      "url": "https://github.com/yuliskov/SmartTube/releases/download/32.80s/SmartTube_stable_32.80_arm64-v8a.apk",
+      "summary": "YouTube for big screens, no sign-in needed",
+      "description": "YouTube for TV screens. Official stable build; no Google sign-in needed.",
+      "icon": "apps/icons/org.smarttube.stable.png",
+      "requires": [],
+      "warning": ""
+    },
+    {
+      "pkg": "com.netflix.mediaclient",
+      "name": "Netflix",
+      "developer": "Netflix · patches 1.1.1",
+      "category": "video",
+      "version": "9.93.0",
+      "size": 167108749,
+      "featured": false,
+      "url": "https://github.com/kitnipanz/7xdash-companion/releases/download/apps-2026-12/Netflix-9.93.0-patches-1.1.1.apk",
+      "summary": "Movies and series",
+      "description": "Netflix 9.93.0 with patches 1.1.1.",
+      "icon": "apps/icons/com.netflix.mediaclient.png",
+      "requires": [],
+      "warning": ""
+    },
+    {
+      "pkg": "com.disney.disneyplus",
+      "name": "Disney+",
+      "developer": "Disney · patches 1.1.1",
+      "category": "video",
+      "version": "26.20.0",
+      "size": 63974055,
+      "featured": false,
+      "url": "https://github.com/kitnipanz/7xdash-companion/releases/download/apps-2026-12/DisneyPlus-26.20.0-patches-1.1.1.apk",
+      "summary": "Disney, Pixar, Marvel, Star Wars",
+      "description": "Disney+ 26.20.0 with patches 1.1.1.",
+      "icon": "apps/icons/com.disney.disneyplus.png",
+      "requires": [],
+      "warning": ""
+    },
+    {
+      "pkg": "com.flappybird.recreation",
+      "name": "Flappy Bird",
+      "developer": "FlappyRecreator",
+      "category": "games",
+      "version": "1.5.5",
+      "size": 12885959,
+      "featured": false,
+      "url": "https://github.com/FlappyRecreator/FlappyB64bitAndroid/releases/download/V1.5.5/Flappy155_signed.apk",
+      "summary": "Tap to fly while parked",
+      "description": "A recreation of the classic tap-to-fly game.",
+      "icon": "apps/icons/com.flappybird.recreation.png",
+      "requires": [],
+      "warning": ""
+    },
+    {
+      "pkg": "com.instagram.android",
+      "name": "FeurStagram",
+      "developer": "jean-voila · unofficial",
+      "category": "social",
+      "version": "456.0.0.53.78",
+      "size": 170814362,
+      "featured": false,
+      "url": "https://github.com/jean-voila/FeurStagram/releases/download/v456-0-0-53-78/feurstagram-456-0-0-53-78.apk",
+      "summary": "Instagram without Reels, feed or ads",
+      "description": "Unofficial, modified Instagram (GPL-3.0): no Reels, feed or ads.",
+      "warning": "Not from Meta: signing in sends your Instagram password through this build.",
+      "icon": "apps/icons/com.instagram.android.png",
+      "requires": []
+    },
+    {
+      "pkg": "com.google.android.apps.maps",
+      "name": "Google Maps Automotive (original)",
+      "developer": "Google",
+      "category": "navigation",
+      "version": "26.10.120003.E",
+      "size": 109141202,
+      "featured": false,
+      "url": "https://github.com/kitnipanz/7xdash-companion/releases/download/v1.9.7-beta/com.google.android.apps.maps_26.10.120003.E-1068833413_minAPI30.arm64-v8a.x86_64.nodpi._apkmirror.com.apk",
+      "summary": "Unpatched Maps for cars with Google built in",
+      "description": "Original Google Maps for Android Automotive 26.10.120003.E, built for cars with Google built in. Most drivers want Google Maps for 7xbox instead.",
+      "icon": "apps/icons/com.google.android.apps.maps.png",
+      "requires": [],
+      "warning": ""
+    }
+  ]
+}
