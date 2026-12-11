@@ -1,0 +1,161 @@
+{
+ "version": 1,
+ "shows": [
+  {
+   "id": "xmas",
+   "name": "7X Christmas",
+   "about": "Snow, Santa crashing into the logo, gags and fireworks; a blast at the end.",
+   "lengthMs": 54000,
+   "files": [
+    {
+     "kind": "script",
+     "path": "xmas/show.zip",
+     "bytes": 3549,
+     "sha256": "d708ff7216464ccde5679fee0c5251aa8bbe37c50de751b6c3c39d4410a12898"
+    },
+    {
+     "kind": "panel",
+     "path": "xmas/show.mpsf.gz",
+     "bytes": 2485369,
+     "sha256": "6335d7fe4c6048cc46e1920b275c6acc4f614de6578166e3d5d4c18d68516eb3"
+    },
+    {
+     "kind": "song",
+     "path": "songs/christmas.mp3",
+     "bytes": 1297807,
+     "sha256": "f517021f478592cb266368a2e39b50339d38c2ba45ff7902bcfa1804f4dd5ede"
+    }
+   ]
+  },
+  {
+   "id": "xmasgala",
+   "name": "7X Christmas Gala",
+   "about": "The grand one: big mirrored light patterns on the Stargate, no gags.",
+   "lengthMs": 54000,
+   "files": [
+    {
+     "kind": "script",
+     "path": "xmasgala/show.zip",
+     "bytes": 3605,
+     "sha256": "a9e6ae3007bd44af2aba0163d68651dddf21bd56d047ab2cab2a5ebab65deebf"
+    },
+    {
+     "kind": "panel",
+     "path": "xmasgala/show.mpsf.gz",
+     "bytes": 2485369,
+     "sha256": "8c1de9a7c5e3393dc49aa62158eb1cc63dc41c1d7ee917536940ef879d0df935"
+    },
+    {
+     "kind": "song",
+     "path": "songs/christmas.mp3",
+     "bytes": 1297807,
+     "sha256": "f517021f478592cb266368a2e39b50339d38c2ba45ff7902bcfa1804f4dd5ede"
+    }
+   ]
+  },
+  {
+   "id": "xmasfunny",
+   "name": "7X Christmas Funny",
+   "about": "The car is a cartoon: googly eyes, winks, a wagging tail, an elf conga.",
+   "lengthMs": 54000,
+   "files": [
+    {
+     "kind": "script",
+     "path": "xmasfunny/show.zip",
+     "bytes": 3101,
+     "sha256": "9acac053cdf6b9c958d2090449aea7f2161f5a468f175dcf1b759496ddb88e61"
+    },
+    {
+     "kind": "panel",
+     "path": "xmasfunny/show.mpsf.gz",
+     "bytes": 2485369,
+     "sha256": "16530b669f7a61221797a4f12036cda556bd75775fda4d644defb4182f48effe"
+    },
+    {
+     "kind": "song",
+     "path": "songs/christmas.mp3",
+     "bytes": 1297807,
+     "sha256": "f517021f478592cb266368a2e39b50339d38c2ba45ff7902bcfa1804f4dd5ede"
+    }
+   ]
+  },
+  {
+   "id": "canonrock",
+   "name": "Canon Rock",
+   "about": "The car's own show.",
+   "lengthMs": 50160,
+   "files": [
+    {
+     "kind": "script",
+     "path": "canonrock/show.zip",
+     "bytes": 2672,
+     "sha256": "4c0f69dcbdf0c1f2b82a1ab8fddcf9735dd06a523c9db9aab87b771ca2f8df30"
+    },
+    {
+     "kind": "panel",
+     "path": "canonrock/show.mpsf.gz",
+     "bytes": 2308633,
+     "sha256": "cc0958866f7cfabf034b34414a78b7621df1c1aca35a85638a04f4e05d11ccbb"
+    },
+    {
+     "kind": "song",
+     "path": "songs/canonrock.mp3",
+     "bytes": 2015346,
+     "sha256": "b9f0516b2ff87ae9b38ba654520772d3b652c86bef70c2b746249504383381f3"
+    }
+   ]
+  },
+  {
+   "id": "radetzkymarch",
+   "name": "Radetzky March",
+   "about": "The car's own show.",
+   "lengthMs": 62160,
+   "files": [
+    {
+     "kind": "script",
+     "path": "radetzkymarch/show.zip",
+     "bytes": 2075,
+     "sha256": "1fad7678efe79347ab34b0c81be0fef3b858072cce866285fb5fbc8405959a2d"
+    },
+    {
+     "kind": "panel",
+     "path": "radetzkymarch/show.mpsf.gz",
+     "bytes": 2860933,
+     "sha256": "34f0b81cce9046543048647096e57e05ec203e359dc03581c1acedda9a4a48fc"
+    },
+    {
+     "kind": "song",
+     "path": "songs/radetzkymarch.mp3",
+     "bytes": 2486656,
+     "sha256": "d7b1fac3e059ebe8a8399230cc34014373f066a788ab606de5271e9bd604f776"
+    }
+   ]
+  },
+  {
+   "id": "weddingmarch",
+   "name": "Wedding March",
+   "about": "The car's own show.",
+   "lengthMs": 48160,
+   "files": [
+    {
+     "kind": "script",
+     "path": "weddingmarch/show.zip",
+     "bytes": 1838,
+     "sha256": "ab9f0b929e620d14412f32789e5ae1beb9d431f55142d66292b086434a9cbbef"
+    },
+    {
+     "kind": "panel",
+     "path": "weddingmarch/show.mpsf.gz",
+     "bytes": 2216583,
+     "sha256": "a3e947c58d1c5e978212a3c54bc75d6a05f5b2b4eea622c0bc13dc1ab8d579aa"
+    },
+    {
+     "kind": "song",
+     "path": "songs/weddingmarch.mp3",
+     "bytes": 1926016,
+     "sha256": "fbc4fd51e00a5f0a0a12ee6b108b473776471e03e3e252f25b5e7218c3af559e"
+    }
+   ]
+  }
+ ]
+}
