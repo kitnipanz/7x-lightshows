@@ -209,21 +209,6 @@
       "warning": "Not from Meta: signing in sends your Instagram password through this build.",
       "icon": "apps/icons/com.instagram.android.png",
       "requires": []
-    },
-    {
-      "pkg": "com.google.android.apps.maps",
-      "name": "Google Maps Automotive (original)",
-      "developer": "Google",
-      "category": "navigation",
-      "version": "26.10.120003.E",
-      "size": 109141202,
-      "featured": false,
-      "url": "https://github.com/kitnipanz/7xdash-companion/releases/download/v1.9.7-beta/com.google.android.apps.maps_26.10.120003.E-1068833413_minAPI30.arm64-v8a.x86_64.nodpi._apkmirror.com.apk",
-      "summary": "Unpatched Maps for cars with Google built in",
-      "description": "Original Google Maps for Android Automotive 26.10.120003.E, built for cars with Google built in. Most drivers want Google Maps for 7xbox instead.",
-      "icon": "apps/icons/com.google.android.apps.maps.png",
-      "requires": [],
-      "warning": ""
     }
   ]
 }
