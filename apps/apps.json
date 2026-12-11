@@ -4,31 +4,38 @@
   "categories": [
     {
       "id": "navigation",
-      "name": "Navigation"
+      "name": "Navigation",
+      "name_th": "นำทาง"
     },
     {
       "id": "charging",
-      "name": "Charging"
+      "name": "Charging",
+      "name_th": "ชาร์จไฟ"
     },
     {
       "id": "video",
-      "name": "Video"
+      "name": "Video",
+      "name_th": "วิดีโอ"
     },
     {
       "id": "music",
-      "name": "Music"
+      "name": "Music",
+      "name_th": "เพลง"
     },
     {
       "id": "social",
-      "name": "Social"
+      "name": "Social",
+      "name_th": "โซเชียล"
     },
     {
       "id": "games",
-      "name": "Games"
+      "name": "Games",
+      "name_th": "เกม"
     },
     {
       "id": "essentials",
-      "name": "Essentials"
+      "name": "Essentials",
+      "name_th": "จำเป็น"
     }
   ],
   "apps": [
