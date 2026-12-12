@@ -87,21 +87,6 @@
       "warning": ""
     },
     {
-      "pkg": "lab.sevenx.dash",
-      "name": "7xDash",
-      "developer": "7x Lab",
-      "category": "essentials",
-      "version": "1.9.10-beta",
-      "size": 91140341,
-      "featured": false,
-      "url": "https://github.com/kitnipanz/7xdash-companion/releases/download/v1.9.10-beta/7xDash-1.9.10-beta-5960482.apk",
-      "summary": "Dashboard companion for the 7X",
-      "description": "7xDash companion app.",
-      "icon": "apps/icons/lab.sevenx.dash.png",
-      "requires": [],
-      "warning": ""
-    },
-    {
       "pkg": "app.morphe.android.youtube",
       "name": "YouTube",
       "developer": "Google · Morphe patches 2.5.0",
