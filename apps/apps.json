@@ -87,21 +87,6 @@
       "warning": ""
     },
     {
-      "pkg": "com.noodlesoftwaredevelopment.pugev",
-      "name": "PugEV",
-      "developer": "Noodle Software Development",
-      "category": "charging",
-      "version": "2.1.11",
-      "size": 51313803,
-      "featured": false,
-      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/PugEV-2.1.11.apk",
-      "summary": "EV chargers on one map",
-      "description": "PugEV: a map of EV charging stations, with availability and plug types.",
-      "icon": "apps/icons/com.noodlesoftwaredevelopment.pugev.png",
-      "requires": [],
-      "warning": ""
-    },
-    {
       "pkg": "app.morphe.android.youtube",
       "name": "YouTube",
       "developer": "Google · Morphe patches 2.5.0",
