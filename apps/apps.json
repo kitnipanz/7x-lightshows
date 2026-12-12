@@ -72,21 +72,6 @@
       "warning": ""
     },
     {
-      "pkg": "com.xatori.Plugshare",
-      "name": "PlugShare",
-      "developer": "PlugShare",
-      "category": "charging",
-      "version": "4.53.0",
-      "size": 35397093,
-      "featured": true,
-      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/PlugShare-4.53.0.apk",
-      "summary": "Find EV chargers near you",
-      "description": "PlugShare: a map of public EV chargers with plug types, check-ins, photos and reviews from other drivers.",
-      "icon": "apps/icons/com.xatori.Plugshare.png",
-      "requires": [],
-      "warning": ""
-    },
-    {
       "pkg": "app.morphe.android.youtube",
       "name": "YouTube",
       "developer": "Google · Morphe patches 2.5.0",
