@@ -179,6 +179,21 @@
       "warning": "Not from Meta: signing in sends your Instagram password through this build.",
       "icon": "apps/icons/com.instagram.android.png",
       "requires": []
+    },
+    {
+      "pkg": "com.nvidia.geforcenow",
+      "name": "GeForce NOW",
+      "developer": "NVIDIA",
+      "category": "games",
+      "version": "6.39.39095563",
+      "size": 99661159,
+      "featured": false,
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/GeForceNOW-6.39.39095563.apk",
+      "summary": "Cloud gaming: PC games streamed to the car",
+      "description": "NVIDIA's cloud gaming service. Streams your PC games over the internet; needs a GeForce NOW account and a fast connection. Play while parked.",
+      "icon": "apps/icons/com.nvidia.geforcenow.png",
+      "requires": [],
+      "warning": ""
     }
   ]
 }
