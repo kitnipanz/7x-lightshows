@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "categories": [
     {
       "id": "navigation",
@@ -104,6 +104,22 @@
       "description": "YouTube Music 9.35.54 with Morphe patches 2.5.0. Signs in with MicroG RE.",
       "icon": "apps/icons/app.morphe.android.apps.youtube.music.png",
       "warning": ""
+    },
+    {
+      "pkg": "com.spotify.music",
+      "name": "[TESTING] Spotify",
+      "developer": "Spotify · patches 1.145.0",
+      "category": "music",
+      "version": "9.2.8.2987",
+      "size": 166264131,
+      "featured": false,
+      "requires": [],
+      "url": "https://github.com/kitnipanz/7xdash-companion/releases/download/apps-2026-12/Spotify-9.2.8.2987-patches-1.145.0.apk",
+      "summary": "Music and podcasts (testing)",
+      "description": "Spotify 9.2.8.2987 with patches 1.145.0. Still in testing.",
+      "icon": "apps/icons/com.spotify.music.png",
+      "warning": "Testing build. \"Continue with Google\" does not work with this patched app: sign in with email, phone or password.",
+      "warning_th": "รุ่นทดสอบ ปุ่ม \"ดำเนินการต่อด้วย Google\" ใช้กับแอปที่แพตช์นี้ไม่ได้ ให้เข้าสู่ระบบด้วยอีเมล เบอร์โทร หรือรหัสผ่าน"
     },
     {
       "pkg": "org.smarttube.stable",
