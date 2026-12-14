@@ -136,6 +136,23 @@
       "warning": ""
     },
     {
+      "pkg": "com.amazon.avod.thirdpartyclient",
+      "name": "Prime Video",
+      "developer": "Amazon",
+      "category": "video",
+      "version": "3.0.484.2547",
+      "size": 192223905,
+      "featured": false,
+      "url": "https://github.com/kitnipanz/7xdash-companion/releases/download/apps-2026-12/PrimeVideo-3.0.484.2547-arm64.apk",
+      "summary": "Movies and series",
+      "description": "Amazon Prime Video 3.0.484.2547.",
+      "icon": "apps/icons/com.amazon.avod.thirdpartyclient.png",
+      "requires": [],
+      "min_host": "0.9.5",
+      "warning": "Needs 7xbox 0.9.5 or newer. On older versions sign-in freezes and the app closes.",
+      "warning_th": "ต้องใช้ 7xbox 0.9.5 ขึ้นไป เวอร์ชันเก่าจะค้างตอนลงชื่อเข้าใช้แล้วแอปปิด"
+    },
+    {
       "pkg": "com.disney.disneyplus",
       "name": "Disney+",
       "developer": "Disney · patches 1.1.1",
