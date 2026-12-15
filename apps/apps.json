@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "categories": [
     {
       "id": "navigation",
@@ -122,6 +122,22 @@
       "warning_th": "ปุ่ม \"ดำเนินการต่อด้วย Google\" ใช้กับแอปที่แพตช์นี้ไม่ได้ ให้เข้าสู่ระบบด้วยอีเมล เบอร์โทร หรือรหัสผ่าน"
     },
     {
+      "pkg": "com.apple.android.music",
+      "name": "[TESTING] Apple Music",
+      "developer": "Apple · patches 1.15.1",
+      "category": "music",
+      "version": "7.0.3",
+      "size": 205472973,
+      "featured": false,
+      "requires": [],
+      "url": "https://github.com/kitnipanz/7xdash-companion/releases/download/apps-2026-12/Apple-Music-7.0.3-patches-1.15.1.apk",
+      "summary": "Music and playlists (testing)",
+      "description": "Apple Music 7.0.3 with patches 1.15.1. Still in testing.",
+      "icon": "apps/icons/com.apple.android.music.png",
+      "warning": "Testing build: sign-in and playback have not been checked yet.",
+      "warning_th": "รุ่นทดสอบ: ยังไม่ได้ตรวจการลงชื่อเข้าใช้และการเล่นเพลง"
+    },
+    {
       "pkg": "org.smarttube.stable",
       "name": "SmartTube",
       "developer": "yuliskov",
@@ -182,6 +198,23 @@
       "icon": "apps/icons/com.disney.disneyplus.png",
       "requires": [],
       "warning": ""
+    },
+    {
+      "pkg": "com.iqiyi.i18n",
+      "name": "iQIYI",
+      "developer": "iQIYI",
+      "category": "video",
+      "version": "8.11.5",
+      "size": 125524184,
+      "featured": false,
+      "url": "https://github.com/kitnipanz/7xdash-companion/releases/download/apps-2026-12/iQIYI-8.11.5.apks",
+      "summary": "Asian dramas, movies and anime",
+      "description": "iQIYI 8.11.5, the original app with its maker's signature.",
+      "icon": "apps/icons/com.iqiyi.i18n.png",
+      "requires": [],
+      "min_host": "0.9.11",
+      "warning": "Needs 7xbox 0.9.11 or newer. Older versions make iQIYI say there is no internet.",
+      "warning_th": "ต้องใช้ 7xbox 0.9.11 ขึ้นไป เวอร์ชันเก่าจะทำให้ iQIYI ขึ้นว่าไม่มีอินเทอร์เน็ต"
     },
     {
       "pkg": "com.flappybird.recreation",
