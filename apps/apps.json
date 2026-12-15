@@ -130,12 +130,13 @@
       "size": 205472973,
       "featured": false,
       "requires": [],
+      "min_host": "0.9.14",
       "url": "https://github.com/kitnipanz/7xdash-companion/releases/download/apps-2026-12/Apple-Music-7.0.3-patches-1.15.1.apk",
       "summary": "Music and playlists (testing)",
       "description": "Apple Music 7.0.3 with patches 1.15.1. Still in testing.",
       "icon": "apps/icons/com.apple.android.music.png",
-      "warning": "Testing build: sign-in and playback have not been checked yet.",
-      "warning_th": "รุ่นทดสอบ: ยังไม่ได้ตรวจการลงชื่อเข้าใช้และการเล่นเพลง"
+      "warning": "Needs 7xbox 0.9.14 or newer; older versions play no sound. Testing build: playback and lyrics work on an emulator, not yet tried on a car. Needs an existing Apple Music subscription.",
+      "warning_th": "ต้องใช้ 7xbox 0.9.14 ขึ้นไป เวอร์ชันเก่าจะไม่มีเสียง รุ่นทดสอบ: เล่นเพลงและเนื้อเพลงได้บนอีมูเลเตอร์ ยังไม่ได้ลองบนรถจริง ต้องสมัคร Apple Music ไว้ก่อนแล้ว"
     },
     {
       "pkg": "org.smarttube.stable",
