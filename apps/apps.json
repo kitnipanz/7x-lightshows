@@ -57,6 +57,24 @@
       "warning": ""
     },
     {
+      "pkg": "com.vialsoft.radarbot_free",
+      "name": "[TESTING] Radarbot",
+      "developer": "Vialsoft",
+      "category": "navigation",
+      "version": "8.1.0",
+      "size": 58893675,
+      "featured": false,
+      "requires": [],
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/Radarbot-8.1.0-arm64.apk",
+      "summary": "Speed camera and traffic alerts",
+      "summary_th": "แจ้งเตือนกล้องจับความเร็วและสภาพการจราจร",
+      "description": "Radarbot 8.1.0 for ARM64. The split APKs were merged and signed with the 7xBox bundle key.",
+      "description_th": "Radarbot 8.1.0 สำหรับ ARM64 รวมไฟล์ APK และลงนามด้วยคีย์ของ 7xBox",
+      "icon": "apps/icons/com.vialsoft.radarbot_free.png",
+      "warning": "Tested only up to the license agreement on a 7xBox 0.9.27 emulator with microG. GPS, camera alerts and background operation remain unverified.",
+      "warning_th": "ทดสอบบนอีมูเลเตอร์ 7xBox 0.9.27 พร้อม microG ถึงหน้าข้อตกลงการใช้งานเท่านั้น ยังไม่ได้ทดสอบ GPS การแจ้งเตือนกล้องจับความเร็ว และการทำงานเบื้องหลัง"
+    },
+    {
       "pkg": "app.revanced.android.gms",
       "name": "MicroG RE",
       "developer": "MorpheApp",
