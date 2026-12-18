@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "categories": [
     {
       "id": "navigation",
@@ -72,6 +72,24 @@
       "warning": ""
     },
     {
+      "pkg": "com.thailand.channel.hdtv",
+      "name": "[TESTING] Thailand TV",
+      "developer": "",
+      "category": "video",
+      "version": "1.0.15",
+      "size": 14048495,
+      "featured": false,
+      "requires": [],
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/Thailand-TV-1.0.15.xapk",
+      "summary": "Thai live TV · Channels currently unavailable",
+      "summary_th": "ดูทีวีออนไลน์ · ขณะนี้โหลดช่องไม่ได้",
+      "description": "Original Thailand Channel 1.0.15 for ARM64 devices.",
+      "description_th": "Thailand Channel เวอร์ชันต้นฉบับ 1.0.15 สำหรับอุปกรณ์ ARM64",
+      "icon": "apps/icons/com.thailand.channel.hdtv.png",
+      "warning": "The configuration server denies access (HTTP 403). The app opens, but channels do not load and playback is unavailable.",
+      "warning_th": "เซิร์ฟเวอร์ปฏิเสธการเข้าถึงไฟล์ตั้งค่า (HTTP 403) เปิดแอปได้ แต่โหลดช่องและดูทีวีไม่ได้"
+    },
+    {
       "pkg": "app.morphe.android.youtube",
       "name": "YouTube",
       "developer": "Google · Morphe patches 2.5.0",
@@ -123,7 +141,7 @@
     },
     {
       "pkg": "com.apple.android.music",
-      "name": "[TESTING] Apple Music",
+      "name": "Apple Music",
       "developer": "Apple · patches 1.15.1",
       "category": "music",
       "version": "7.0.3",
@@ -132,11 +150,11 @@
       "requires": [],
       "min_host": "0.9.14",
       "url": "https://github.com/kitnipanz/7xdash-companion/releases/download/apps-2026-12/Apple-Music-7.0.3-patches-1.15.1.apk",
-      "summary": "Music and playlists (testing)",
-      "description": "Apple Music 7.0.3 with patches 1.15.1. Still in testing.",
+      "summary": "Music and playlists",
+      "description": "Apple Music 7.0.3 with patches 1.15.1.",
       "icon": "apps/icons/com.apple.android.music.png",
-      "warning": "Needs 7xbox 0.9.14 or newer; older versions play no sound. Testing build: playback and lyrics work on an emulator, not yet tried on a car. Needs an existing Apple Music subscription.",
-      "warning_th": "ต้องใช้ 7xbox 0.9.14 ขึ้นไป เวอร์ชันเก่าจะไม่มีเสียง รุ่นทดสอบ: เล่นเพลงและเนื้อเพลงได้บนอีมูเลเตอร์ ยังไม่ได้ลองบนรถจริง ต้องสมัคร Apple Music ไว้ก่อนแล้ว"
+      "warning": "Requires 7xbox 0.9.14 or newer for audio and an existing Apple Music subscription. Playback and lyrics were verified on an emulator only.",
+      "warning_th": "ต้องใช้ 7xbox 0.9.14 ขึ้นไปจึงจะมีเสียง และต้องสมัคร Apple Music ไว้ก่อน ตรวจสอบการเล่นเพลงและเนื้อเพลงบนอีมูเลเตอร์เท่านั้น"
     },
     {
       "pkg": "org.smarttube.stable",
