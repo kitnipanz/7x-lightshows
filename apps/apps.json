@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "categories": [
     {
       "id": "navigation",
@@ -90,6 +90,23 @@
       "warning": ""
     },
     {
+      "pkg": "org.zwanoo.android.speedtest",
+      "name": "Speedtest",
+      "developer": "Ookla",
+      "category": "essentials",
+      "version": "7.1.4",
+      "size": 32022790,
+      "featured": false,
+      "requires": [],
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/Speedtest-7.1.4.apk",
+      "summary": "Internet speed test",
+      "summary_th": "ทดสอบความเร็วอินเทอร์เน็ต",
+      "description": "Measure download speed, upload speed and latency on your current network.",
+      "description_th": "วัดความเร็วดาวน์โหลด อัปโหลด และความหน่วงของเครือข่ายที่เชื่อมต่ออยู่",
+      "icon": "apps/icons/org.zwanoo.android.speedtest.png",
+      "warning": ""
+    },
+    {
       "pkg": "com.thailand.channel.hdtv",
       "name": "[TESTING] Thailand TV",
       "developer": "",
@@ -173,6 +190,23 @@
       "icon": "apps/icons/com.apple.android.music.png",
       "warning": "Requires 7xbox 0.9.14 or newer for audio and an existing Apple Music subscription. Playback and lyrics were verified on an emulator only.",
       "warning_th": "ต้องใช้ 7xbox 0.9.14 ขึ้นไปจึงจะมีเสียง และต้องสมัคร Apple Music ไว้ก่อน ตรวจสอบการเล่นเพลงและเนื้อเพลงบนอีมูเลเตอร์เท่านั้น"
+    },
+    {
+      "pkg": "com.gmm.atimemedia",
+      "name": "AtimeFungfin",
+      "developer": "Atime Media",
+      "category": "music",
+      "version": "7.0.10",
+      "size": 35334630,
+      "featured": false,
+      "requires": [],
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/AtimeFungfin-7.0.10.apks",
+      "summary": "Thai radio and shows",
+      "summary_th": "ฟังวิทยุและรายการจาก Atime",
+      "description": "Listen to live radio and shows from Atime.",
+      "description_th": "ฟังวิทยุสดและรายการต่าง ๆ จาก Atime",
+      "icon": "apps/icons/com.gmm.atimemedia.png",
+      "warning": ""
     },
     {
       "pkg": "org.smarttube.stable",
