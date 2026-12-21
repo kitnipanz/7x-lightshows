@@ -104,8 +104,7 @@
       "description": "Ask Claude questions and explore ideas by voice. Requires Android 12L or later on ARM64.",
       "description_th": "ถามคำถามและแลกเปลี่ยนไอเดียกับ Claude ด้วยเสียง รองรับ Android 12L ขึ้นไปบน ARM64",
       "icon": "apps/icons/com.anthropic.aibo.png",
-      "warning": "",
-      "min_host": "0.9.32"
+      "warning": ""
     },
     {
       "pkg": "org.zwanoo.android.speedtest",
