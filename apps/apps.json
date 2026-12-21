@@ -57,24 +57,6 @@
       "warning": ""
     },
     {
-      "pkg": "com.vialsoft.radarbot_free",
-      "name": "[TESTING] Radarbot",
-      "developer": "Vialsoft",
-      "category": "navigation",
-      "version": "8.1.0",
-      "size": 58893675,
-      "featured": false,
-      "requires": [],
-      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/Radarbot-8.1.0-arm64.apk",
-      "summary": "Speed camera and traffic alerts",
-      "summary_th": "แจ้งเตือนกล้องจับความเร็วและสภาพการจราจร",
-      "description": "Radarbot 8.1.0 for ARM64. The split APKs were merged and signed with the 7xBox bundle key.",
-      "description_th": "Radarbot 8.1.0 สำหรับ ARM64 รวมไฟล์ APK และลงนามด้วยคีย์ของ 7xBox",
-      "icon": "apps/icons/com.vialsoft.radarbot_free.png",
-      "warning": "Tested only up to the license agreement on a 7xBox 0.9.27 emulator with microG. GPS, camera alerts and background operation remain unverified.",
-      "warning_th": "ทดสอบบนอีมูเลเตอร์ 7xBox 0.9.27 พร้อม microG ถึงหน้าข้อตกลงการใช้งานเท่านั้น ยังไม่ได้ทดสอบ GPS การแจ้งเตือนกล้องจับความเร็ว และการทำงานเบื้องหลัง"
-    },
-    {
       "pkg": "app.revanced.android.gms",
       "name": "MicroG RE",
       "developer": "MorpheApp",
@@ -88,6 +70,24 @@
       "icon": "apps/icons/app.revanced.android.gms.png",
       "requires": [],
       "warning": ""
+    },
+    {
+      "pkg": "com.brave.browser_nightly",
+      "name": "Brave Nightly",
+      "developer": "Brave Software",
+      "category": "essentials",
+      "version": "1.104.9",
+      "size": 225778712,
+      "featured": false,
+      "requires": [],
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/Bravearm64Universal.apk",
+      "summary": "Browse the web with Brave Nightly",
+      "summary_th": "ท่องเว็บด้วย Brave Nightly",
+      "description": "Try upcoming Brave browser features in the Nightly build for ARM64.",
+      "description_th": "ทดลองฟีเจอร์ใหม่ของเบราว์เซอร์ Brave ในรุ่น Nightly สำหรับ ARM64",
+      "icon": "apps/icons/com.brave.browser_nightly.png",
+      "warning": "Preview build. Some features may be unstable.",
+      "warning_th": "รุ่นทดลอง บางฟีเจอร์อาจทำงานไม่เสถียร"
     },
     {
       "pkg": "com.anthropic.aibo",
@@ -122,24 +122,6 @@
       "description_th": "วัดความเร็วดาวน์โหลด อัปโหลด และความหน่วงของเครือข่ายที่เชื่อมต่ออยู่",
       "icon": "apps/icons/org.zwanoo.android.speedtest.png",
       "warning": ""
-    },
-    {
-      "pkg": "com.thailand.channel.hdtv",
-      "name": "[TESTING] Thailand TV",
-      "developer": "",
-      "category": "video",
-      "version": "1.0.15",
-      "size": 14048495,
-      "featured": false,
-      "requires": [],
-      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/Thailand-TV-1.0.15.xapk",
-      "summary": "Thai live TV · Channels currently unavailable",
-      "summary_th": "ดูทีวีออนไลน์ · ขณะนี้โหลดช่องไม่ได้",
-      "description": "Original Thailand Channel 1.0.15 for ARM64 devices.",
-      "description_th": "Thailand Channel เวอร์ชันต้นฉบับ 1.0.15 สำหรับอุปกรณ์ ARM64",
-      "icon": "apps/icons/com.thailand.channel.hdtv.png",
-      "warning": "The configuration server denies access (HTTP 403). The app opens, but channels do not load and playback is unavailable.",
-      "warning_th": "เซิร์ฟเวอร์ปฏิเสธการเข้าถึงไฟล์ตั้งค่า (HTTP 403) เปิดแอปได้ แต่โหลดช่องและดูทีวีไม่ได้"
     },
     {
       "pkg": "app.morphe.android.youtube",
@@ -333,6 +315,24 @@
       "warning": "Not from Meta: signing in sends your Instagram password through this build.",
       "icon": "apps/icons/com.instagram.android.png",
       "requires": []
+    },
+    {
+      "pkg": "com.zhiliaoapp.musically",
+      "name": "TikTok",
+      "developer": "TikTok · unofficial patched build",
+      "category": "social",
+      "version": "48.2.1",
+      "size": 528689928,
+      "featured": false,
+      "requires": [],
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/TikTok-48.2.1-patches-0.88.0.apk",
+      "summary": "Watch and share short videos",
+      "summary_th": "ดูและแชร์วิดีโอสั้น",
+      "description": "TikTok 48.2.1 with patch set 0.88.0. Tested up to the welcome screen in 7xBox.",
+      "description_th": "TikTok 48.2.1 พร้อมแพตช์ 0.88.0 ทดสอบแล้วว่าเปิดถึงหน้าต้อนรับใน 7xBox ได้",
+      "icon": "apps/icons/com.zhiliaoapp.musically.png",
+      "warning": "Unofficial build. Only sign in if you trust this modified app.",
+      "warning_th": "แอปนี้ผ่านการดัดแปลง โปรดเข้าสู่ระบบเฉพาะเมื่อคุณเชื่อถือแอปนี้"
     },
     {
       "pkg": "com.nvidia.geforcenow",
