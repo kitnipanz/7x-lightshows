@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "categories": [
     {
       "id": "navigation",
@@ -57,19 +57,38 @@
       "warning": ""
     },
     {
+      "pkg": "app.morphe.android.gms",
+      "name": "MicroG RE 8.0.0",
+      "developer": "MorpheApp",
+      "category": "essentials",
+      "version": "8.0.0",
+      "size": 47358705,
+      "featured": false,
+      "url": "https://github.com/MorpheApp/MicroG-RE/releases/download/8.0.0/microg-8.0.0-icon-arm64-v8a.apk",
+      "summary": "Google sign-in for apps built for MicroG RE 8",
+      "description": "Installs separately from 7.6.0. Keep 7.6.0 for the current 7xBox versions of Maps, YouTube and YouTube Music.",
+      "icon": "apps/icons/app.revanced.android.gms.png",
+      "requires": [],
+      "warning": "",
+      "summary_th": "ลงชื่อเข้าใช้ Google สำหรับแอปที่รองรับ MicroG RE 8",
+      "description_th": "ติดตั้งแยกจาก 7.6.0 โปรดเก็บ 7.6.0 ไว้สำหรับ Maps, YouTube และ YouTube Music รุ่นปัจจุบันของ 7xBox"
+    },
+    {
       "pkg": "app.revanced.android.gms",
-      "name": "MicroG RE",
+      "name": "MicroG RE 7.6.0",
       "developer": "MorpheApp",
       "category": "essentials",
       "version": "7.6.0",
       "size": 46216979,
       "featured": false,
       "url": "https://github.com/MorpheApp/MicroG-RE/releases/download/7.6.0/microg-7.6.0-icon-arm64-v8a.apk",
-      "summary": "Google sign-in for Morphe-patched apps",
-      "description": "A microG fork that serves apps patched by Morphe or ReVanced (Maps for 7xbox, YouTube, YouTube Music). Install it first. Unpatched Google apps use \"Google services\" instead.",
+      "summary": "Required by 7xBox Maps, YouTube and YouTube Music",
+      "description": "Keep this version for the current 7xBox apps. MicroG RE 8 uses a different package.",
       "icon": "apps/icons/app.revanced.android.gms.png",
       "requires": [],
-      "warning": ""
+      "warning": "",
+      "summary_th": "จำเป็นสำหรับ Maps, YouTube และ YouTube Music ของ 7xBox",
+      "description_th": "เก็บรุ่นนี้ไว้สำหรับแอปปัจจุบันของ 7xBox เนื่องจาก MicroG RE 8 ใช้ชื่อแพ็กเกจอื่น"
     },
     {
       "pkg": "com.brave.browser_nightly",
