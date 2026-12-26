@@ -44,15 +44,17 @@
       "name": "Google Maps for 7xbox",
       "developer": "Google · patched for Zeekr",
       "category": "navigation",
-      "version": "26.10.120003.E · zeekr.4 grey",
+      "version": "26.10.120003.E · zeekr.4 grey · Weighted Arrival",
       "size": 105999938,
       "featured": true,
       "requires": [
         "app.revanced.android.gms"
       ],
-      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/maps-zeekr-0.2.0-zeekr.4-grey.apk",
-      "summary": "Google Maps Automotive, patched for this car",
-      "description": "Google Maps for Android Automotive with the zeekr-maps-automotive-patches (0.2.0-zeekr.4). Runs with MicroG RE. Its maps on the HUD and the driver display work with Road view and the driver display map. Gray night map: at night the map is gray like Tesla's (charcoal land, light gray roads) instead of deep blue.",
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/maps-zeekr-0.2.0-zeekr.4-grey-weighted.apk",
+      "summary": "Vehicle speed correction and battery estimates throughout the route",
+      "summary_th": "ปรับความเร็วและคำนวณแบตเมื่อถึงปลายทางตลอดเส้นทาง",
+      "description_th": "ใช้กับ MicroG RE และ 7xBox 0.9.79 ขึ้นไปเพื่อคำนวณแบตเมื่อถึงปลายทางจากแบตจริงและการใช้ไฟล่าสุด หากมี Maps อยู่แล้วให้เลือกติดตั้งซ้ำ",
+      "description": "For weighted arrival estimates use 7xBox 0.9.79 or later and reinstall Maps from this page. Google Maps for Android Automotive with the zeekr-maps-automotive-patches (0.2.0-zeekr.4). Runs with MicroG RE. Its maps on the HUD and the driver display work with Road view and the driver display map. Gray night map: at night the map is gray like Tesla's (charcoal land, light gray roads) instead of deep blue.",
       "icon": "apps/icons/app.morphe.android.apps.maps.automotive.png",
       "warning": ""
     },
