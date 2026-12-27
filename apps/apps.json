@@ -59,6 +59,46 @@
       "warning": ""
     },
     {
+      "pkg": "com.vialsoft.radarbot_free",
+      "name": "Radarbot [TESTING]",
+      "developer": "Iteration Mobile",
+      "category": "navigation",
+      "version": "8.7.0",
+      "size": 233606041,
+      "featured": false,
+      "min_host": "0.9.87",
+      "requires": [
+        "com.huawei.hwid"
+      ],
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/Radarbot-Huawei-8.7.0.apk",
+      "sha256": "4216f642a59337bcc7e23e83cc24d3fd868d8e300ee3409cb964dc236eddc183",
+      "icon": "apps/icons/com.vialsoft.radarbot_free.png",
+      "summary": "Camera alerts. Installs HMS Core automatically.",
+      "summary_th": "เตือนกล้องความเร็ว พร้อมติดตั้ง HMS Core อัตโนมัติ",
+      "description": "Huawei Edition. Allow location access. The first map download may take a moment. If the store page stays blank, tap Back to Radarbot.",
+      "description_th": "รุ่น Huawei กรุณาอนุญาตตำแหน่ง โหลดแผนที่ครั้งแรกอาจใช้เวลา หากหน้าร้านว่าง ให้กดกลับไปยัง Radarbot",
+      "warning": "Testing only. Alerts may be missing. Follow road signs and speed limits.",
+      "warning_th": "อยู่ระหว่างทดสอบ อาจแจ้งเตือนไม่ครบ โปรดปฏิบัติตามป้ายและข้อจำกัดความเร็ว"
+    },
+    {
+      "pkg": "com.huawei.hwid",
+      "name": "HMS Core",
+      "developer": "Huawei",
+      "category": "essentials",
+      "version": "6.16.2.300",
+      "size": 94540209,
+      "featured": false,
+      "min_host": "0.9.87",
+      "requires": [],
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/HMS-Core-6.16.2.300.apk",
+      "sha256": "4bc52f2bcf756e0b2e39e7bd3d94079974fb97ef7ad09704e44e2ed50b8d9cf1",
+      "icon": "apps/icons/com.huawei.hwid.png",
+      "summary": "Map services for Radarbot Huawei Edition.",
+      "summary_th": "บริการแผนที่สำหรับ Radarbot รุ่น Huawei",
+      "description": "Installed automatically with Radarbot inside 7xBox. Keep it installed for the map to work.",
+      "description_th": "ติดตั้งอัตโนมัติพร้อม Radarbot ภายใน 7xBox ควรเก็บไว้เพื่อให้แผนที่ทำงานได้"
+    },
+    {
       "pkg": "app.morphe.android.gms",
       "name": "MicroG RE 8.0.0",
       "developer": "MorpheApp",
