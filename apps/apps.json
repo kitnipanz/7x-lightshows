@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "categories": [
     {
       "id": "navigation",
@@ -91,6 +91,24 @@
       "warning": "",
       "summary_th": "จำเป็นสำหรับ Maps, YouTube และ YouTube Music ของ 7xBox",
       "description_th": "เก็บรุ่นนี้ไว้สำหรับแอปปัจจุบันของ 7xBox เนื่องจาก MicroG RE 8 ใช้ชื่อแพ็กเกจอื่น"
+    },
+    {
+      "pkg": "com.noodlesoftwaredevelopment.pugev",
+      "name": "PugEV · TESTING",
+      "developer": "Noodle Software Development",
+      "category": "charging",
+      "version": "3.0.1",
+      "size": 59580110,
+      "featured": false,
+      "requires": [],
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/PugEV-3.0.1-arm64-v8a.xapk",
+      "icon": "apps/icons/com.noodlesoftwaredevelopment.pugev.png",
+      "summary": "Find EV chargers and check connector types and power.",
+      "summary_th": "ค้นหาสถานีชาร์จ ดูประเภทหัวชาร์จและกำลังไฟ",
+      "description": "Search by station name or allow location to see nearby chargers. Tap Navigate to send the destination to Google Maps.",
+      "description_th": "ค้นหาด้วยชื่อสถานี หรืออนุญาตตำแหน่งเพื่อดูสถานีใกล้คุณ กดนำทางเพื่อส่งปลายทางไป Google Maps",
+      "warning": "TESTING · Google Maps may stall while loading routes. Tested on an ARM64 emulator only.",
+      "warning_th": "TESTING · Google Maps อาจค้างขณะโหลดเส้นทาง ทดสอบเฉพาะบน Emulator ARM64"
     },
     {
       "pkg": "com.brave.browser_nightly",
