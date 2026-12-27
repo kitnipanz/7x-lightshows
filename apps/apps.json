@@ -94,7 +94,7 @@
     },
     {
       "pkg": "com.noodlesoftwaredevelopment.pugev",
-      "name": "PugEV · TESTING",
+      "name": "PugEV",
       "developer": "Noodle Software Development",
       "category": "charging",
       "version": "3.0.1",
@@ -105,10 +105,8 @@
       "icon": "apps/icons/com.noodlesoftwaredevelopment.pugev.png",
       "summary": "Find EV chargers and check connector types and power.",
       "summary_th": "ค้นหาสถานีชาร์จ ดูประเภทหัวชาร์จและกำลังไฟ",
-      "description": "Search by station name or allow location to see nearby chargers. Tap Navigate to send the destination to Google Maps.",
-      "description_th": "ค้นหาด้วยชื่อสถานี หรืออนุญาตตำแหน่งเพื่อดูสถานีใกล้คุณ กดนำทางเพื่อส่งปลายทางไป Google Maps",
-      "warning": "TESTING · Google Maps may stall while loading routes. Tested on an ARM64 emulator only.",
-      "warning_th": "TESTING · Google Maps อาจค้างขณะโหลดเส้นทาง ทดสอบเฉพาะบน Emulator ARM64"
+      "description": "Find charging stations by name or location. With 7xBox 0.9.86 or later, open PugEV and Google Maps in separate panes. Tap Navigate to start guidance or add a stop to your current route.",
+      "description_th": "ค้นหาสถานีชาร์จจากชื่อหรือตำแหน่ง ใน 7xBox 0.9.86 ขึ้นไป เปิด PugEV กับ Google Maps คนละช่อง แล้วกดนำทางเพื่อเริ่มเส้นทางหรือเพิ่มจุดแวะระหว่างทาง"
     },
     {
       "pkg": "com.brave.browser_nightly",
