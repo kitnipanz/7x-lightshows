@@ -269,6 +269,24 @@
       "warning_th": "ปุ่ม \"ดำเนินการต่อด้วย Google\" ใช้กับแอปที่แพตช์นี้ไม่ได้ ให้เข้าสู่ระบบด้วยอีเมล เบอร์โทร หรือรหัสผ่าน"
     },
     {
+      "pkg": "com.spotify.music.morphe",
+      "name": "Spotify [TESTING]",
+      "developer": "Spotify · patches 1.8.0",
+      "category": "music",
+      "version": "9.2.14.22",
+      "size": 88250126,
+      "featured": false,
+      "requires": [],
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/Spotify-9.2.14.22-patches-1.8.0.apk",
+      "summary": "Music and podcasts",
+      "summary_th": "เพลงและพอดแคสต์",
+      "description": "Spotify 9.2.14.22 with Morphe patches 1.8.0. Installs separately from Spotify.",
+      "description_th": "Spotify 9.2.14.22 พร้อมแพตช์ Morphe 1.8.0 ติดตั้งแยกจาก Spotify รุ่นเดิม",
+      "icon": "apps/icons/com.spotify.music.png",
+      "warning": "Testing only. Some features may be unstable.",
+      "warning_th": "อยู่ระหว่างทดสอบ บางฟีเจอร์อาจทำงานไม่เสถียร"
+    },
+    {
       "pkg": "com.apple.android.music",
       "name": "Apple Music",
       "developer": "Apple · patches 1.15.1",
