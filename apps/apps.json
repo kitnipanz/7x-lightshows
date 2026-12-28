@@ -253,22 +253,6 @@
       "warning": ""
     },
     {
-      "pkg": "com.spotify.music",
-      "name": "Spotify",
-      "developer": "Spotify · patches 1.145.0",
-      "category": "music",
-      "version": "9.2.8.2987",
-      "size": 166264131,
-      "featured": false,
-      "requires": [],
-      "url": "https://github.com/kitnipanz/7xdash-companion/releases/download/apps-2026-12/Spotify-9.2.8.2987-patches-1.145.0.apk",
-      "summary": "Music and podcasts",
-      "description": "Spotify 9.2.8.2987 with patches 1.145.0.",
-      "icon": "apps/icons/com.spotify.music.png",
-      "warning": "\"Continue with Google\" does not work with this patched app: sign in with email, phone or password.",
-      "warning_th": "ปุ่ม \"ดำเนินการต่อด้วย Google\" ใช้กับแอปที่แพตช์นี้ไม่ได้ ให้เข้าสู่ระบบด้วยอีเมล เบอร์โทร หรือรหัสผ่าน"
-    },
-    {
       "pkg": "com.spotify.music.morphe",
       "name": "Spotify",
       "developer": "Spotify · patches 1.8.0",
