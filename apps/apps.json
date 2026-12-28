@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "categories": [
     {
       "id": "navigation",
@@ -60,7 +60,7 @@
     },
     {
       "pkg": "com.vialsoft.radarbot_free",
-      "name": "Radarbot [TESTING]",
+      "name": "Radarbot",
       "developer": "Iteration Mobile",
       "category": "navigation",
       "version": "8.7.0",
@@ -77,8 +77,8 @@
       "summary_th": "เตือนกล้องความเร็ว พร้อมติดตั้ง HMS Core อัตโนมัติ",
       "description": "Huawei Edition. Allow location access. The first map download may take a moment. If the store page stays blank, tap Back to Radarbot.",
       "description_th": "รุ่น Huawei กรุณาอนุญาตตำแหน่ง โหลดแผนที่ครั้งแรกอาจใช้เวลา หากหน้าร้านว่าง ให้กดกลับไปยัง Radarbot",
-      "warning": "Testing only. Alerts may be missing. Follow road signs and speed limits.",
-      "warning_th": "อยู่ระหว่างทดสอบ อาจแจ้งเตือนไม่ครบ โปรดปฏิบัติตามป้ายและข้อจำกัดความเร็ว"
+      "warning": "Alerts may be missing. Follow road signs and speed limits.",
+      "warning_th": "อาจแจ้งเตือนไม่ครบ โปรดปฏิบัติตามป้ายและข้อจำกัดความเร็ว"
     },
     {
       "pkg": "com.huawei.hwid",
