@@ -270,7 +270,7 @@
     },
     {
       "pkg": "com.spotify.music.morphe",
-      "name": "Spotify [TESTING]",
+      "name": "Spotify",
       "developer": "Spotify · patches 1.8.0",
       "category": "music",
       "version": "9.2.14.22",
@@ -283,8 +283,8 @@
       "description": "Spotify 9.2.14.22 with Morphe patches 1.8.0. Installs separately from Spotify.",
       "description_th": "Spotify 9.2.14.22 พร้อมแพตช์ Morphe 1.8.0 ติดตั้งแยกจาก Spotify รุ่นเดิม",
       "icon": "apps/icons/com.spotify.music.png",
-      "warning": "Testing only. Some features may be unstable.",
-      "warning_th": "อยู่ระหว่างทดสอบ บางฟีเจอร์อาจทำงานไม่เสถียร"
+      "warning": "",
+      "warning_th": ""
     },
     {
       "pkg": "com.apple.android.music",
