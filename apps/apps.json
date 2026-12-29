@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "categories": [
     {
       "id": "navigation",
@@ -333,6 +333,25 @@
       "icon": "apps/icons/com.netflix.mediaclient.png",
       "requires": [],
       "warning": ""
+    },
+    {
+      "pkg": "com.wbd.hbomax",
+      "name": "HBO Max [TESTING]",
+      "developer": "HBO Max · patches 1.4.4",
+      "category": "video",
+      "version": "22.2.1.2",
+      "size": 69438411,
+      "sha256": "b4943e2d12f29583d0933849f539e602372f30f974f8ede23d1944a01d68acfb",
+      "featured": false,
+      "requires": [],
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/HBO-Max-22.2.1.2-patches-1.4.4.apk",
+      "summary": "Movies and series",
+      "summary_th": "ภาพยนตร์และซีรีส์",
+      "description": "HBO Max 22.2.1.2 with Morphe patches 1.4.4.",
+      "description_th": "HBO Max 22.2.1.2 พร้อมแพตช์ Morphe 1.4.4",
+      "icon": "apps/icons/com.wbd.hbomax.png",
+      "warning": "Testing only. Sign-in and playback have not been verified on 7xBox.",
+      "warning_th": "รุ่นทดสอบ ยังไม่ได้ยืนยันการเข้าสู่ระบบและเล่นวิดีโอบน 7xBox"
     },
     {
       "pkg": "com.amazon.avod.thirdpartyclient",
