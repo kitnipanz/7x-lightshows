@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "categories": [
     {
       "id": "navigation",
@@ -373,6 +373,25 @@
       "warning": "TESTING · May require a separate sign-in. If you have the original com.wbd.stream installed, its signature may conflict. Uninstalling removes local data.",
       "warning_th": "TESTING · อาจต้องเข้าสู่ระบบใหม่ หากมีรุ่น Original ที่ใช้ com.wbd.stream ลายเซ็นอาจต่างกัน การถอนแอปจะลบข้อมูลในเครื่อง",
       "min_host": "0.9.97.2"
+    },
+    {
+      "pkg": "com.doonung.activity",
+      "name": "Monomax (TESTING)",
+      "developer": "Monomax",
+      "category": "video",
+      "version": "9.9.1",
+      "size": 76496726,
+      "sha256": "ce9657354f0c8397c51e2cf0648de133917948f20a6d799b0169620c6974b3ed",
+      "featured": false,
+      "requires": [],
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/Monomax-9.9.1-TESTING-ce965735.xapk",
+      "summary": "Movies and series",
+      "summary_th": "ภาพยนตร์และซีรีส์",
+      "description": "Monomax 9.9.1 for testing sign-in and video playback in 7xBox.",
+      "description_th": "Monomax 9.9.1 สำหรับทดสอบการเข้าสู่ระบบและการเล่นวิดีโอใน 7xBox",
+      "icon": "apps/icons/com.doonung.activity.png",
+      "warning": "TESTING · Requires Android 12L (API 32) or later and an ARM64 device.",
+      "warning_th": "TESTING · ต้องใช้ Android 12L (API 32) ขึ้นไปและอุปกรณ์ ARM64"
     },
     {
       "pkg": "com.amazon.avod.thirdpartyclient",
