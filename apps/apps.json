@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "categories": [
     {
       "id": "navigation",
@@ -352,6 +352,26 @@
       "icon": "apps/icons/com.wbd.hbomax.png",
       "warning": "Switching from Original requires uninstalling it first because the signatures differ. This removes local data and downloads. Sign in again after installation.",
       "warning_th": "หากเปลี่ยนจากรุ่น Original ให้ถอนรุ่นเดิมก่อนเพราะลายเซ็นต่างกัน ข้อมูลในแอปและรายการดาวน์โหลดจะถูกลบ ต้องเข้าสู่ระบบใหม่หลังติดตั้ง",
+      "min_host": "0.9.97.2"
+    },
+    {
+      "pkg": "com.wbd.stream",
+      "name": "HBO Max (TESTING)",
+      "developer": "HBO Max · Morphe 1.4.4",
+      "category": "video",
+      "version": "22.2.1.2",
+      "size": 69586052,
+      "sha256": "2949f1aeffee74e53e12c4937bce88e0c037578e569c464d2d8174d911d521d7",
+      "featured": false,
+      "requires": [],
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/HBO-Max-22.2.1.2-Morphe-1.4.4-TESTING-2949f1ae.apk",
+      "summary": "TESTING · Separate installation",
+      "summary_th": "TESTING · ติดตั้งแยกจากรุ่นหลัก",
+      "description": "Morphe 1.4.4 test build for video playback checks in 7xBox.",
+      "description_th": "รุ่นทดสอบ Morphe 1.4.4 สำหรับตรวจการเล่นวิดีโอใน 7xBox",
+      "icon": "apps/icons/com.wbd.hbomax.png",
+      "warning": "TESTING · May require a separate sign-in. If you have the original com.wbd.stream installed, its signature may conflict. Uninstalling removes local data.",
+      "warning_th": "TESTING · อาจต้องเข้าสู่ระบบใหม่ หากมีรุ่น Original ที่ใช้ com.wbd.stream ลายเซ็นอาจต่างกัน การถอนแอปจะลบข้อมูลในเครื่อง",
       "min_host": "0.9.97.2"
     },
     {
