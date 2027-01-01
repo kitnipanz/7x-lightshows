@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "categories": [
     {
       "id": "navigation",
@@ -376,22 +376,22 @@
     },
     {
       "pkg": "com.doonung.activity",
-      "name": "Monomax (TESTING)",
+      "name": "Monomax 9.2.0 (TESTING)",
       "developer": "Monomax",
       "category": "video",
-      "version": "9.9.1",
-      "size": 76496726,
-      "sha256": "ce9657354f0c8397c51e2cf0648de133917948f20a6d799b0169620c6974b3ed",
+      "version": "9.2.0",
+      "size": 47615760,
+      "sha256": "0ee9280f7cfb66514c39e26cde175ee1365921d59ed2a963ba0e06b6cc9ad152",
       "featured": false,
       "requires": [],
-      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/Monomax-9.9.1-TESTING-ce965735.xapk",
+      "url": "https://github.com/kitnipanz/7x-lightshows/releases/download/apps/Monomax-9.2.0-TESTING-0ee9280f.xapk",
       "summary": "Movies and series",
       "summary_th": "ภาพยนตร์และซีรีส์",
-      "description": "Monomax 9.9.1 for testing sign-in and video playback in 7xBox.",
-      "description_th": "Monomax 9.9.1 สำหรับทดสอบการเข้าสู่ระบบและการเล่นวิดีโอใน 7xBox",
+      "description": "Test whether Monomax 9.2.0 opens and plays videos in 7xBox.",
+      "description_th": "ทดสอบการเปิดแอปและเล่นวิดีโอด้วย Monomax 9.2.0 ใน 7xBox",
       "icon": "apps/icons/com.doonung.activity.png",
-      "warning": "TESTING · Requires Android 12L (API 32) or later and an ARM64 device.",
-      "warning_th": "TESTING · ต้องใช้ Android 12L (API 32) ขึ้นไปและอุปกรณ์ ARM64"
+      "warning": "TESTING · ARM64 only. If 9.9.1 is installed, select Reinstall. You may need to sign in again.",
+      "warning_th": "TESTING · สำหรับ ARM64 เท่านั้น หากมีรุ่น 9.9.1 ให้เลือก “ติดตั้งใหม่” อาจต้องเข้าสู่ระบบอีกครั้ง"
     },
     {
       "pkg": "com.amazon.avod.thirdpartyclient",
